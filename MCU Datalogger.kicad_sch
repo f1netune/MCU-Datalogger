@@ -4768,7 +4768,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 153.67 73.66 270)
+		(at 153.67 73.66 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4777,25 +4777,23 @@
 		(fields_autoplaced yes)
 		(uuid "2f6400ed-7524-40e3-87a3-4896b8da99e7")
 		(property "Reference" "C3"
-			(at 152.3999 69.85 0)
+			(at 153.67 66.04 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Value" "22pF"
-			(at 154.9399 69.85 0)
+			(at 153.67 68.58 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 149.86 74.6252 0)
+			(at 157.48 72.6948 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5041,7 +5039,7 @@
 	)
 	(symbol
 		(lib_id "Device:Crystal")
-		(at 166.37 64.77 270)
+		(at 166.37 64.77 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5055,7 +5053,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Value" "16Mhz"
@@ -5064,7 +5062,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Crystal:Crystal_SMD_5032-2Pin_5.0x3.2mm_HandSoldering"
