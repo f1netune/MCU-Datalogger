@@ -2604,6 +2604,17 @@
 			(uuid "0ac3ff17-bfa1-403c-8f71-6a8209b4dd18")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/libraries/3D/DS1337S+.STEP"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 90 -180 180)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0805_2012Metric"
 		(layer "F.Cu")
@@ -3563,6 +3574,17 @@
 			(uuid "afee1eaf-bf6a-4b06-b48f-d003b047c5a8")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/libraries/3D/ATMEGA328P-AU.STEP"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 -0 -0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0805_2012Metric"
 		(layer "F.Cu")
