@@ -4176,6 +4176,16 @@
 		)
 		(uuid "291da480-0687-4524-a8ad-ceeca41eb5d1")
 	)
+	(label "abc1"
+		(at 184.15 39.37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2c2976f2-96b3-44cb-b8d5-fa6e9f79adcc")
+	)
 	(label "D2"
 		(at 166.37 143.51 0)
 		(effects
