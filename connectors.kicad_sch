@@ -1091,7 +1091,7 @@
 		)
 		(uuid "a18b24f8-f8f7-43f2-a7fa-883b8e27a207")
 	)
-	(hierarchical_label "SCL"
+	(hierarchical_label "SCK"
 		(shape passive)
 		(at 55.88 54.61 180)
 		(effects
