@@ -3148,6 +3148,16 @@
 	)
 	(wire
 		(pts
+			(xy 115.57 153.67) (xy 119.38 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d6ce557-a07e-467a-be62-c14697e54342")
+	)
+	(wire
+		(pts
 			(xy 166.37 57.15) (xy 180.34 57.15)
 		)
 		(stroke
@@ -3265,16 +3275,6 @@
 			(type default)
 		)
 		(uuid "5e683bf0-c360-4445-904e-b4f8cb33eb59")
-	)
-	(wire
-		(pts
-			(xy 243.84 33.02) (xy 243.84 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5f159338-66a6-4fd6-ba36-48192f1ce862")
 	)
 	(wire
 		(pts
@@ -4246,6 +4246,16 @@
 		)
 		(uuid "436fb1ee-e9d8-47c4-a198-168a1a44f32c")
 	)
+	(label "SCK"
+		(at 115.57 153.67 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4958a825-056a-4462-8a21-43b7a9ff3c63")
+	)
 	(label "SCL"
 		(at 40.64 55.88 0)
 		(effects
@@ -4436,7 +4446,7 @@
 		)
 		(uuid "b6e1335d-5dd3-4ea2-b5ec-8fcf664e13f3")
 	)
-	(label "SCL"
+	(label "SCK"
 		(at 194.31 62.23 180)
 		(effects
 			(font
@@ -4976,72 +4986,6 @@
 			(project ""
 				(path "/1ebb9653-4ee9-4228-a59f-dc6e15c75ff0"
 					(reference "H1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 243.84 33.02 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "42f8cad1-a0bf-44cb-90c1-584b815e08db")
-		(property "Reference" "#FLG01"
-			(at 243.84 31.115 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 243.84 27.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 243.84 33.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 243.84 33.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 243.84 33.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "a9a60e09-0b16-4fcb-aea6-669ab3212594")
-		)
-		(instances
-			(project ""
-				(path "/1ebb9653-4ee9-4228-a59f-dc6e15c75ff0"
-					(reference "#FLG01")
 					(unit 1)
 				)
 			)
@@ -7657,6 +7601,16 @@
 		(pin "TX" output
 			(at 119.38 140.97 180)
 			(uuid "eb435b93-a87e-4d74-9e2f-765a9fd819aa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCK" passive
+			(at 119.38 153.67 180)
+			(uuid "364ca1c7-fa86-467f-a259-e9acb13eb0c7")
 			(effects
 				(font
 					(size 1.27 1.27)
