@@ -2,4 +2,6 @@
   (version 7)
   (lib (name "ATMEGA328P-AU")(type "KiCad")(uri "${KIPRJMOD}/libraries/ATMEGA328P-AU")(options "")(descr ""))
   (lib (name "DS1337S_")(type "KiCad")(uri "${KIPRJMOD}/libraries/DS1337S_")(options "")(descr ""))
+  (lib (name "amb_logo_10mm_negative")(type "KiCad")(uri "C:/Users/MONSTER/Desktop/amb_logo_10mm_negative")(options "")(descr ""))
+  (lib (name "amb_logo_6mm_negative")(type "KiCad")(uri "C:/Users/MONSTER/Desktop/amb_logo_6mm_negative")(options "")(descr ""))
 )
